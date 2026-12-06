@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imu-complementary-filter"
+version = "0.1.0"
+description = "Complementary filter for roll and pitch from accelerometer and gyroscope"
+requires-python = ">=3.8"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["complementary"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
